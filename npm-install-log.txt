@@ -1,0 +1,451 @@
+﻿node.exe : npm verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\no
+dejs\node_modules\npm\bin\npm-cli.js
+строка:1 знак:1
++ & "C:\Program Files\nodejs/node.exe" "C:\Program Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (npm verbose cli...\bin\npm-cli.js 
+   :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+npm info using npm@11.8.0
+npm info using node@v24.13.1
+npm verbose title npm install
+npm verbose argv "install" "--loglevel" "verbose"
+npm verbose logfile logs-max:10 dir:C:\Users\drago\AppData\Local\npm-cache\_log
+s\2026-02-16T01_38_39_645Z-
+npm verbose logfile C:\Users\drago\AppData\Local\npm-cache\_logs\2026-02-16T01_
+38_39_645Z-debug-0.log
+npm http cache https://registry.npmjs.org/@headlessui%2freact 16ms (cache hit)
+npm http cache https://registry.npmjs.org/react 14ms (cache hit)
+npm http cache https://registry.npmjs.org/react-dom 22ms (cache hit)
+npm http cache https://registry.npmjs.org/@types%2fnode 28ms (cache hit)
+npm http cache https://registry.npmjs.org/@types%2freact 8ms (cache hit)
+npm http cache https://registry.npmjs.org/@types%2freact-dom 9ms (cache hit)
+npm http cache https://registry.npmjs.org/autoprefixer 5ms (cache hit)
+npm http cache https://registry.npmjs.org/postcss 5ms (cache hit)
+npm http cache https://registry.npmjs.org/next 44ms (cache hit)
+npm http cache https://registry.npmjs.org/@opentelemetry%2fapi 6ms (cache hit)
+npm http cache https://registry.npmjs.org/fibers 5ms (cache hit)
+npm http cache https://registry.npmjs.org/node-sass 5ms (cache hit)
+npm http cache https://registry.npmjs.org/sass 5ms (cache hit)
+npm http cache https://registry.npmjs.org/tailwindcss 17ms (cache hit)
+npm http cache https://registry.npmjs.org/typescript 24ms (cache hit)
+npm http cache https://registry.npmjs.org/client-only 18ms (cache hit)
+npm http cache https://registry.npmjs.org/csstype 19ms (cache hit)
+npm http cache https://registry.npmjs.org/@tanstack%2freact-virtual 24ms (cache
+ hit)
+npm http cache https://registry.npmjs.org/@types%2fscheduler 24ms (cache hit)
+npm http cache https://registry.npmjs.org/loose-envify 28ms (cache hit)
+npm http cache https://registry.npmjs.org/scheduler 36ms (cache hit)
+npm http cache https://registry.npmjs.org/loose-envify 66ms (cache hit)
+npm http cache https://registry.npmjs.org/@types%2fprop-types 66ms (cache hit)
+npm http cache https://registry.npmjs.org/picocolors 67ms (cache hit)
+npm http cache https://registry.npmjs.org/browserslist 70ms (cache hit)
+npm http cache https://registry.npmjs.org/fraction.js 75ms (cache hit)
+npm http cache https://registry.npmjs.org/normalize-range 72ms (cache hit)
+npm http cache https://registry.npmjs.org/postcss-value-parser 71ms (cache hit)
+npm http cache https://registry.npmjs.org/caniuse-lite 83ms (cache hit)
+npm http cache https://registry.npmjs.org/picocolors 86ms (cache hit)
+npm http cache https://registry.npmjs.org/nanoid 90ms (cache hit)
+npm http cache https://registry.npmjs.org/source-map-js 56ms (cache hit)
+npm http cache https://registry.npmjs.org/busboy 56ms (cache hit)
+npm http cache https://registry.npmjs.org/zod 66ms (cache hit)
+npm http cache https://registry.npmjs.org/@next%2fenv 97ms (cache hit)
+npm http cache https://registry.npmjs.org/styled-jsx 129ms (cache hit)
+npm http cache https://registry.npmjs.org/@swc%2fhelpers 131ms (cache hit)
+npm http cache https://registry.npmjs.org/caniuse-lite 141ms (cache hit)
+npm http cache https://registry.npmjs.org/@next%2fswc-darwin-x64 165ms (cache h
+it)
+npm http cache https://registry.npmjs.org/@next%2fswc-darwin-arm64 174ms (cache
+ hit)
+npm http cache https://registry.npmjs.org/@next%2fswc-linux-x64-gnu 200ms (cach
+e hit)
+npm http cache https://registry.npmjs.org/@next%2fswc-linux-x64-musl 220ms (cac
+he hit)
+npm http cache https://registry.npmjs.org/@next%2fswc-linux-arm64-gnu 242ms (ca
+che hit)
+npm http cache https://registry.npmjs.org/@next%2fswc-win32-x64-msvc 278ms (cac
+he hit)
+npm http cache https://registry.npmjs.org/@next%2fswc-linux-arm64-musl 220ms (c
+ache hit)
+npm http cache https://registry.npmjs.org/@next%2fswc-win32-ia32-msvc 293ms (ca
+che hit)
+npm http cache https://registry.npmjs.org/arg 245ms (cache hit)
+npm http cache https://registry.npmjs.org/@next%2fswc-win32-arm64-msvc 259ms (c
+ache hit)
+npm http cache https://registry.npmjs.org/jiti 217ms (cache hit)
+npm http cache https://registry.npmjs.org/dlv 249ms (cache hit)
+npm http cache https://registry.npmjs.org/is-glob 197ms (cache hit)
+npm http cache https://registry.npmjs.org/sucrase 149ms (cache hit)
+npm http cache https://registry.npmjs.org/resolve 180ms (cache hit)
+npm http cache https://registry.npmjs.org/chokidar 122ms (cache hit)
+npm http cache https://registry.npmjs.org/lilconfig 77ms (cache hit)
+npm http cache https://registry.npmjs.org/fast-glob 104ms (cache hit)
+npm http cache https://registry.npmjs.org/didyoumean 64ms (cache hit)
+npm http cache https://registry.npmjs.org/micromatch 63ms (cache hit)
+npm http cache https://registry.npmjs.org/postcss-js 44ms (cache hit)
+npm http cache https://registry.npmjs.org/glob-parent 38ms (cache hit)
+npm http cache https://registry.npmjs.org/object-hash 37ms (cache hit)
+npm http cache https://registry.npmjs.org/normalize-path 38ms (cache hit)
+npm http cache https://registry.npmjs.org/postcss-import 33ms (cache hit)
+npm http cache https://registry.npmjs.org/postcss-nested 32ms (cache hit)
+npm http cache https://registry.npmjs.org/@alloc%2fquick-lru 29ms (cache hit)
+npm http cache https://registry.npmjs.org/postcss-selector-parser 26ms (cache h
+it)
+npm http cache https://registry.npmjs.org/postcss-load-config 30ms (cache hit)
+npm http cache https://registry.npmjs.org/react 15ms (cache hit)
+npm http cache https://registry.npmjs.org/react-dom 18ms (cache hit)
+npm http cache https://registry.npmjs.org/@tanstack%2fvirtual-core 5ms (cache h
+it)
+npm http cache https://registry.npmjs.org/baseline-browser-mapping 10ms (cache 
+hit)
+npm http cache https://registry.npmjs.org/caniuse-lite 15ms (cache hit)
+npm http cache https://registry.npmjs.org/electron-to-chromium 30ms (cache hit)
+npm http cache https://registry.npmjs.org/update-browserslist-db 51ms (cache hi
+t)
+npm http cache https://registry.npmjs.org/node-releases 53ms (cache hit)
+npm http cache https://registry.npmjs.org/escalade 5ms (cache hit)
+npm http cache https://registry.npmjs.org/react 18ms (cache hit)
+npm http cache https://registry.npmjs.org/tslib 7ms (cache hit)
+npm http cache https://registry.npmjs.org/streamsearch 9ms (cache hit)
+npm http cache https://registry.npmjs.org/js-tokens 3ms (cache hit)
+npm http cache https://registry.npmjs.org/ts-node 4ms (cache hit)
+npm http cache https://registry.npmjs.org/@swc%2fcore 10ms (cache hit)
+npm http cache https://registry.npmjs.org/@swc%2fwasm 6ms (cache hit)
+npm http cache https://registry.npmjs.org/@types%2fnode 20ms (cache hit)
+npm http cache https://registry.npmjs.org/typescript 26ms (cache hit)
+npm http cache https://registry.npmjs.org/anymatch 28ms (cache hit)
+npm http cache https://registry.npmjs.org/braces 33ms (cache hit)
+npm http cache https://registry.npmjs.org/is-binary-path 34ms (cache hit)
+npm http cache https://registry.npmjs.org/@nodelib%2ffs.stat 35ms (cache hit)
+npm http cache https://registry.npmjs.org/readdirp 40ms (cache hit)
+npm http cache https://registry.npmjs.org/merge2 38ms (cache hit)
+npm http cache https://registry.npmjs.org/@nodelib%2ffs.walk 42ms (cache hit)
+npm http cache https://registry.npmjs.org/fsevents 44ms (cache hit)
+npm http cache https://registry.npmjs.org/is-extglob 45ms (cache hit)
+npm http cache https://registry.npmjs.org/braces 46ms (cache hit)
+npm http cache https://registry.npmjs.org/picomatch 47ms (cache hit)
+npm http cache https://registry.npmjs.org/yaml 30ms (cache hit)
+npm http cache https://registry.npmjs.org/camelcase-css 35ms (cache hit)
+npm http cache https://registry.npmjs.org/read-cache 40ms (cache hit)
+npm http cache https://registry.npmjs.org/is-core-module 28ms (cache hit)
+npm http cache https://registry.npmjs.org/cssesc 35ms (cache hit)
+npm http cache https://registry.npmjs.org/path-parse 29ms (cache hit)
+npm http cache https://registry.npmjs.org/util-deprecate 35ms (cache hit)
+npm http cache https://registry.npmjs.org/supports-preserve-symlinks-flag 28ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/@jridgewell%2fgen-mapping 27ms (cache
+ hit)
+npm http cache https://registry.npmjs.org/lines-and-columns 25ms (cache hit)
+npm http cache https://registry.npmjs.org/commander 28ms (cache hit)
+npm http cache https://registry.npmjs.org/mz 20ms (cache hit)
+npm http cache https://registry.npmjs.org/pirates 21ms (cache hit)
+npm http cache https://registry.npmjs.org/tinyglobby 20ms (cache hit)
+npm http cache https://registry.npmjs.org/ts-interface-checker 20ms (cache hit)
+npm http cache https://registry.npmjs.org/binary-extensions 5ms (cache hit)
+npm http cache https://registry.npmjs.org/fill-range 6ms (cache hit)
+npm http cache https://registry.npmjs.org/to-regex-range 4ms (cache hit)
+npm http cache https://registry.npmjs.org/fastq 5ms (cache hit)
+npm http cache https://registry.npmjs.org/@nodelib%2ffs.scandir 5ms (cache hit)
+npm http cache https://registry.npmjs.org/run-parallel 5ms (cache hit)
+npm http cache https://registry.npmjs.org/reusify 5ms (cache hit)
+npm http cache https://registry.npmjs.org/queue-microtask 3ms (cache hit)
+npm http fetch GET 200 https://registry.npmjs.org/is-number 71ms (cache revalid
+ated)
+npm http fetch GET 200 https://registry.npmjs.org/pify 220ms (cache revalidated
+)
+npm http fetch GET 200 https://registry.npmjs.org/hasown 222ms (cache revalidat
+ed)
+npm http fetch GET 200 https://registry.npmjs.org/function-bind 223ms (cache re
+validated)
+npm http fetch GET 200 https://registry.npmjs.org/object-assign 248ms (cache re
+validated)
+npm http fetch GET 200 https://registry.npmjs.org/fdir 249ms (cache revalidated
+)
+npm http fetch GET 200 https://registry.npmjs.org/thenify-all 260ms (cache reva
+lidated)
+npm http fetch GET 200 https://registry.npmjs.org/@jridgewell%2fsourcemap-codec
+ 489ms (cache revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/any-promise 631ms (cache reva
+lidated)
+npm http fetch GET 200 https://registry.npmjs.org/@jridgewell%2ftrace-mapping 8
+80ms (cache revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/@jridgewell%2fresolve-uri 857
+ms (cache revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/thenify 322ms (cache revalida
+ted)
+npm http cache yaml@https://registry.npmjs.org/yaml/-/yaml-2.8.2.tgz 0ms (cache
+ hit)
+npm http cache escalade@https://registry.npmjs.org/escalade/-/escalade-3.2.0.tg
+z 0ms (cache hit)
+npm http cache thenify@https://registry.npmjs.org/thenify/-/thenify-3.3.1.tgz 0
+ms (cache hit)
+npm http cache is-number@https://registry.npmjs.org/is-number/-/is-number-7.0.0
+.tgz 0ms (cache hit)
+npm http cache @jridgewell/resolve-uri@https://registry.npmjs.org/@jridgewell/r
+esolve-uri/-/resolve-uri-3.1.2.tgz 0ms (cache hit)
+npm http cache thenify-all@https://registry.npmjs.org/thenify-all/-/thenify-all
+-1.6.0.tgz 0ms (cache hit)
+npm http cache object-assign@https://registry.npmjs.org/object-assign/-/object-
+assign-4.1.1.tgz 0ms (cache hit)
+npm http cache any-promise@https://registry.npmjs.org/any-promise/-/any-promise
+-1.3.0.tgz 0ms (cache hit)
+npm http cache @jridgewell/trace-mapping@https://registry.npmjs.org/@jridgewell
+/trace-mapping/-/trace-mapping-0.3.31.tgz 0ms (cache hit)
+npm http cache @jridgewell/sourcemap-codec@https://registry.npmjs.org/@jridgewe
+ll/sourcemap-codec/-/sourcemap-codec-1.5.5.tgz 0ms (cache hit)
+npm http cache ts-interface-checker@https://registry.npmjs.org/ts-interface-che
+cker/-/ts-interface-checker-0.1.13.tgz 0ms (cache hit)
+npm http cache tinyglobby@https://registry.npmjs.org/tinyglobby/-/tinyglobby-0.
+2.15.tgz 0ms (cache hit)
+npm http cache pirates@https://registry.npmjs.org/pirates/-/pirates-4.0.7.tgz 0
+ms (cache hit)
+npm http cache @jridgewell/gen-mapping@https://registry.npmjs.org/@jridgewell/g
+en-mapping/-/gen-mapping-0.3.13.tgz 0ms (cache hit)
+npm http cache mz@https://registry.npmjs.org/mz/-/mz-2.7.0.tgz 0ms (cache hit)
+npm http cache lines-and-columns@https://registry.npmjs.org/lines-and-columns/-
+/lines-and-columns-1.2.4.tgz 0ms (cache hit)
+npm http cache commander@https://registry.npmjs.org/commander/-/commander-4.1.1
+.tgz 0ms (cache hit)
+npm http cache queue-microtask@https://registry.npmjs.org/queue-microtask/-/que
+ue-microtask-1.2.3.tgz 0ms (cache hit)
+npm http cache function-bind@https://registry.npmjs.org/function-bind/-/functio
+n-bind-1.1.2.tgz 0ms (cache hit)
+npm http cache hasown@https://registry.npmjs.org/hasown/-/hasown-2.0.2.tgz 0ms 
+(cache hit)
+npm http cache supports-preserve-symlinks-flag@https://registry.npmjs.org/suppo
+rts-preserve-symlinks-flag/-/supports-preserve-symlinks-flag-1.0.0.tgz 0ms (cac
+he hit)
+npm http cache is-core-module@https://registry.npmjs.org/is-core-module/-/is-co
+re-module-2.16.1.tgz 0ms (cache hit)
+npm http cache path-parse@https://registry.npmjs.org/path-parse/-/path-parse-1.
+0.7.tgz 0ms (cache hit)
+npm http cache pify@https://registry.npmjs.org/pify/-/pify-2.3.0.tgz 0ms (cache
+ hit)
+npm http cache cssesc@https://registry.npmjs.org/cssesc/-/cssesc-3.0.0.tgz 0ms 
+(cache hit)
+npm http cache util-deprecate@https://registry.npmjs.org/util-deprecate/-/util-
+deprecate-1.0.2.tgz 0ms (cache hit)
+npm http cache camelcase-css@https://registry.npmjs.org/camelcase-css/-/camelca
+se-css-2.0.1.tgz 0ms (cache hit)
+npm http cache read-cache@https://registry.npmjs.org/read-cache/-/read-cache-1.
+0.0.tgz 0ms (cache hit)
+npm http cache is-extglob@https://registry.npmjs.org/is-extglob/-/is-extglob-2.
+1.1.tgz 0ms (cache hit)
+npm http cache binary-extensions@https://registry.npmjs.org/binary-extensions/-
+/binary-extensions-2.3.0.tgz 0ms (cache hit)
+npm http cache to-regex-range@https://registry.npmjs.org/to-regex-range/-/to-re
+gex-range-5.0.1.tgz 0ms (cache hit)
+npm http cache @nodelib/fs.scandir@https://registry.npmjs.org/@nodelib/fs.scand
+ir/-/fs.scandir-2.1.5.tgz 0ms (cache hit)
+npm http cache @nodelib/fs.walk@https://registry.npmjs.org/@nodelib/fs.walk/-/f
+s.walk-1.2.8.tgz 0ms (cache hit)
+npm http cache reusify@https://registry.npmjs.org/reusify/-/reusify-1.1.0.tgz 0
+ms (cache hit)
+npm http cache @nodelib/fs.stat@https://registry.npmjs.org/@nodelib/fs.stat/-/f
+s.stat-2.0.5.tgz 0ms (cache hit)
+npm http cache run-parallel@https://registry.npmjs.org/run-parallel/-/run-paral
+lel-1.2.0.tgz 0ms (cache hit)
+npm http cache fastq@https://registry.npmjs.org/fastq/-/fastq-1.20.1.tgz 0ms (c
+ache hit)
+npm http cache merge2@https://registry.npmjs.org/merge2/-/merge2-1.4.1.tgz 0ms 
+(cache hit)
+npm http cache fill-range@https://registry.npmjs.org/fill-range/-/fill-range-7.
+1.1.tgz 0ms (cache hit)
+npm http cache picomatch@https://registry.npmjs.org/picomatch/-/picomatch-2.3.1
+.tgz 0ms (cache hit)
+npm http cache readdirp@https://registry.npmjs.org/readdirp/-/readdirp-3.6.0.tg
+z 0ms (cache hit)
+npm http cache is-binary-path@https://registry.npmjs.org/is-binary-path/-/is-bi
+nary-path-2.1.0.tgz 0ms (cache hit)
+npm http cache braces@https://registry.npmjs.org/braces/-/braces-3.0.3.tgz 0ms 
+(cache hit)
+npm http cache anymatch@https://registry.npmjs.org/anymatch/-/anymatch-3.1.3.tg
+z 0ms (cache hit)
+npm http cache sucrase@https://registry.npmjs.org/sucrase/-/sucrase-3.35.1.tgz 
+0ms (cache hit)
+npm http cache resolve@https://registry.npmjs.org/resolve/-/resolve-1.22.11.tgz
+ 0ms (cache hit)
+npm http cache postcss-nested@https://registry.npmjs.org/postcss-nested/-/postc
+ss-nested-6.2.0.tgz 0ms (cache hit)
+npm http cache postcss-selector-parser@https://registry.npmjs.org/postcss-selec
+tor-parser/-/postcss-selector-parser-6.1.2.tgz 0ms (cache hit)
+npm http cache postcss-js@https://registry.npmjs.org/postcss-js/-/postcss-js-4.
+1.0.tgz 0ms (cache hit)
+npm http cache postcss-import@https://registry.npmjs.org/postcss-import/-/postc
+ss-import-15.1.0.tgz 0ms (cache hit)
+npm http cache object-hash@https://registry.npmjs.org/object-hash/-/object-hash
+-3.0.0.tgz 0ms (cache hit)
+npm http cache normalize-path@https://registry.npmjs.org/normalize-path/-/norma
+lize-path-3.0.0.tgz 0ms (cache hit)
+npm http cache micromatch@https://registry.npmjs.org/micromatch/-/micromatch-4.
+0.8.tgz 0ms (cache hit)
+npm http cache lilconfig@https://registry.npmjs.org/lilconfig/-/lilconfig-2.1.0
+.tgz 0ms (cache hit)
+npm http cache jiti@https://registry.npmjs.org/jiti/-/jiti-1.21.7.tgz 0ms (cach
+e hit)
+npm http cache is-glob@https://registry.npmjs.org/is-glob/-/is-glob-4.0.3.tgz 0
+ms (cache hit)
+npm http cache glob-parent@https://registry.npmjs.org/glob-parent/-/glob-parent
+-6.0.2.tgz 0ms (cache hit)
+npm http cache fast-glob@https://registry.npmjs.org/fast-glob/-/fast-glob-3.3.3
+.tgz 0ms (cache hit)
+npm http cache didyoumean@https://registry.npmjs.org/didyoumean/-/didyoumean-1.
+2.2.tgz 0ms (cache hit)
+npm http cache chokidar@https://registry.npmjs.org/chokidar/-/chokidar-3.6.0.tg
+z 0ms (cache hit)
+npm http cache dlv@https://registry.npmjs.org/dlv/-/dlv-1.1.3.tgz 0ms (cache hi
+t)
+npm http cache @alloc/quick-lru@https://registry.npmjs.org/@alloc/quick-lru/-/q
+uick-lru-5.2.0.tgz 0ms (cache hit)
+npm http cache scheduler@https://registry.npmjs.org/scheduler/-/scheduler-0.23.
+2.tgz 0ms (cache hit)
+npm http cache js-tokens@https://registry.npmjs.org/js-tokens/-/js-tokens-4.0.0
+.tgz 0ms (cache hit)
+npm http cache arg@https://registry.npmjs.org/arg/-/arg-5.0.2.tgz 0ms (cache hi
+t)
+npm http cache loose-envify@https://registry.npmjs.org/loose-envify/-/loose-env
+ify-1.4.0.tgz 0ms (cache hit)
+npm http cache source-map-js@https://registry.npmjs.org/source-map-js/-/source-
+map-js-1.2.1.tgz 0ms (cache hit)
+npm http cache nanoid@https://registry.npmjs.org/nanoid/-/nanoid-3.3.11.tgz 0ms
+ (cache hit)
+npm http cache @swc/helpers@https://registry.npmjs.org/@swc/helpers/-/helpers-0
+.5.1.tgz 0ms (cache hit)
+npm http cache streamsearch@https://registry.npmjs.org/streamsearch/-/streamsea
+rch-1.1.0.tgz 0ms (cache hit)
+npm http cache zod@https://registry.npmjs.org/zod/-/zod-3.21.4.tgz 0ms (cache h
+it)
+npm http cache tslib@https://registry.npmjs.org/tslib/-/tslib-2.8.1.tgz 0ms (ca
+che hit)
+npm http cache styled-jsx@https://registry.npmjs.org/styled-jsx/-/styled-jsx-5.
+1.1.tgz 0ms (cache hit)
+npm http cache @next/env@https://registry.npmjs.org/@next/env/-/env-13.4.3.tgz 
+0ms (cache hit)
+npm http cache update-browserslist-db@https://registry.npmjs.org/update-browser
+slist-db/-/update-browserslist-db-1.2.3.tgz 0ms (cache hit)
+npm http cache node-releases@https://registry.npmjs.org/node-releases/-/node-re
+leases-2.0.27.tgz 0ms (cache hit)
+npm http cache electron-to-chromium@https://registry.npmjs.org/electron-to-chro
+mium/-/electron-to-chromium-1.5.286.tgz 0ms (cache hit)
+npm http cache busboy@https://registry.npmjs.org/busboy/-/busboy-1.6.0.tgz 0ms 
+(cache hit)
+npm http cache baseline-browser-mapping@https://registry.npmjs.org/baseline-bro
+wser-mapping/-/baseline-browser-mapping-2.9.19.tgz 0ms (cache hit)
+npm http cache @types/scheduler@https://registry.npmjs.org/@types/scheduler/-/s
+cheduler-0.26.0.tgz 0ms (cache hit)
+npm http cache postcss-value-parser@https://registry.npmjs.org/postcss-value-pa
+rser/-/postcss-value-parser-4.2.0.tgz 0ms (cache hit)
+npm http cache normalize-range@https://registry.npmjs.org/normalize-range/-/nor
+malize-range-0.1.2.tgz 0ms (cache hit)
+npm http cache picocolors@https://registry.npmjs.org/picocolors/-/picocolors-1.
+1.1.tgz 0ms (cache hit)
+npm http cache fraction.js@https://registry.npmjs.org/fraction.js/-/fraction.js
+-4.3.7.tgz 0ms (cache hit)
+npm http cache caniuse-lite@https://registry.npmjs.org/caniuse-lite/-/caniuse-l
+ite-1.0.30001770.tgz 0ms (cache hit)
+npm http cache @types/prop-types@https://registry.npmjs.org/@types/prop-types/-
+/prop-types-15.7.15.tgz 0ms (cache hit)
+npm http cache browserslist@https://registry.npmjs.org/browserslist/-/browsersl
+ist-4.28.1.tgz 0ms (cache hit)
+npm http cache @tanstack/virtual-core@https://registry.npmjs.org/@tanstack/virt
+ual-core/-/virtual-core-3.13.18.tgz 0ms (cache hit)
+npm http cache csstype@https://registry.npmjs.org/csstype/-/csstype-3.2.3.tgz 0
+ms (cache hit)
+npm http cache @tanstack/react-virtual@https://registry.npmjs.org/@tanstack/rea
+ct-virtual/-/react-virtual-3.13.18.tgz 0ms (cache hit)
+npm http cache client-only@https://registry.npmjs.org/client-only/-/client-only
+-0.0.1.tgz 0ms (cache hit)
+npm http cache typescript@https://registry.npmjs.org/typescript/-/typescript-5.
+0.4.tgz 0ms (cache hit)
+npm http cache @types/react-dom@https://registry.npmjs.org/@types/react-dom/-/r
+eact-dom-18.2.4.tgz 0ms (cache hit)
+npm http cache @types/react@https://registry.npmjs.org/@types/react/-/react-18.
+2.6.tgz 0ms (cache hit)
+npm http cache next@https://registry.npmjs.org/next/-/next-13.4.3.tgz 0ms (cach
+e hit)
+npm http cache tailwindcss@https://registry.npmjs.org/tailwindcss/-/tailwindcss
+-3.3.2.tgz 0ms (cache hit)
+npm http cache autoprefixer@https://registry.npmjs.org/autoprefixer/-/autoprefi
+xer-10.4.14.tgz 0ms (cache hit)
+npm http cache @types/node@https://registry.npmjs.org/@types/node/-/node-20.2.1
+.tgz 0ms (cache hit)
+npm http cache postcss@https://registry.npmjs.org/postcss/-/postcss-8.4.23.tgz 
+0ms (cache hit)
+npm http cache react-dom@https://registry.npmjs.org/react-dom/-/react-dom-18.2.
+0.tgz 0ms (cache hit)
+npm http cache @headlessui/react@https://registry.npmjs.org/@headlessui/react/-
+/react-1.7.19.tgz 0ms (cache hit)
+npm http cache picomatch@https://registry.npmjs.org/picomatch/-/picomatch-4.0.3
+.tgz 0ms (cache hit)
+npm http cache fdir@https://registry.npmjs.org/fdir/-/fdir-6.5.0.tgz 0ms (cache
+ hit)
+npm http cache glob-parent@https://registry.npmjs.org/glob-parent/-/glob-parent
+-5.1.2.tgz 0ms (cache hit)
+npm http cache glob-parent@https://registry.npmjs.org/glob-parent/-/glob-parent
+-5.1.2.tgz 0ms (cache hit)
+npm http cache react@https://registry.npmjs.org/react/-/react-18.2.0.tgz 0ms (c
+ache hit)
+npm http cache postcss-load-config@https://registry.npmjs.org/postcss-load-conf
+ig/-/postcss-load-config-4.0.2.tgz 0ms (cache hit)
+npm http cache lilconfig@https://registry.npmjs.org/lilconfig/-/lilconfig-3.1.3
+.tgz 0ms (cache hit)
+npm http cache postcss@https://registry.npmjs.org/postcss/-/postcss-8.4.14.tgz 
+0ms (cache hit)
+npm http cache @next/swc-win32-x64-msvc@https://registry.npmjs.org/@next/swc-wi
+n32-x64-msvc/-/swc-win32-x64-msvc-13.4.3.tgz 0ms (cache hit)
+npm http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories
+/bulk 1065ms
+npm http fetch GET 200 https://registry.npmjs.org/zod 337ms (cache revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/postcss 707ms (cache revalida
+ted)
+npm http fetch GET 200 https://registry.npmjs.org/next 743ms (cache revalidated
+)
+npm http fetch GET 200 https://registry.npmjs.org/autoprefixer 278ms (cache rev
+alidated)
+npm http fetch GET 200 https://registry.npmjs.org/postcss-load-config 293ms (ca
+che revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/postcss-js 297ms (cache reval
+idated)
+npm http fetch GET 200 https://registry.npmjs.org/postcss-nested 301ms (cache r
+evalidated)
+npm http fetch GET 200 https://registry.npmjs.org/postcss-import 306ms (cache r
+evalidated)
+npm http fetch GET 200 https://registry.npmjs.org/tailwindcss 662ms (cache reva
+lidated)
+npm warn deprecated next@13.4.3: This version has a security vulnerability. Ple
+ase upgrade to a patched version. See https://nextjs.org/blog/security-update-2
+025-12-11 for more details.
+npm warn cleanup Failed to remove some directories [
+npm warn cleanup   [
+npm warn cleanup     'D:\\Project\\React\\car_showcase\\node_modules\\@next\\.s
+wc-win32-x64-msvc-OxuIk7K2',
+npm warn cleanup     [Error: EPERM: operation not permitted, unlink 'D:\Project
+\React\car_showcase\node_modules\@next\.swc-win32-x64-msvc-OxuIk7K2\next-swc.wi
+n32-x64-msvc.node'] {
+npm warn cleanup       errno: -4048,
+npm warn cleanup       code: 'EPERM',
+npm warn cleanup       syscall: 'unlink',
+npm warn cleanup       path: 'D:\\Project\\React\\car_showcase\\node_modules\\@
+next\\.swc-win32-x64-msvc-OxuIk7K2\\next-swc.win32-x64-msvc.node'
+npm warn cleanup     }
+npm warn cleanup   ]
+npm warn cleanup ]
+
+added 110 packages, removed 1 package, and audited 111 packages in 19s
+
+28 packages are looking for funding
+  run `npm fund` for details
+
+3 vulnerabilities (2 moderate, 1 critical)
+
+To address all issues, run:
+  npm audit fix --force
+
+Run `npm audit` for details.
+npm verbose cwd D:\Project\React\car_showcase
+npm verbose os Windows_NT 10.0.26200
+npm verbose node v24.13.1
+npm verbose npm  v11.8.0
+npm verbose exit 0
+npm info ok
