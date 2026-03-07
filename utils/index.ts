@@ -53,23 +53,47 @@ export const deleteSearchParams = (type: string) => {
   return newPathname;
 };
 
-export async function fetchCars({ manufacturer, year, model, limit, fuel }: { manufacturer: string; year: number; fuel: string; limit: number; model: string; }){
-    const headers={
-        'x-rapidapi-key': 'f0c628a0demshf17788242bc2b49p1e5c5bjsne32e55a85475',
-        'x-rapidapi-host': 'cars-by-api-ninjas.p.rapidapi.com'
-    }
-    const response=await fetch(`https://cars-by-api-ninjas.p.rapidapi.com/v1/cars?make=${manufacturer}&year=${year}&model=${model}&limit=${limit}&fuel_type=${fuel}`, {
-        headers: headers
-    });
-    const result=await response.json();
-    return result;
-}
+// export async function fetchCars({ manufacturer, year, model, limit, fuel }: { manufacturer: string; year: number; fuel: string; limit: number; model: string; }){
+//     const headers={
+//         'x-rapidapi-key': 'f0c628a0demshf17788242bc2b49p1e5c5bjsne32e55a85475',
+//         'x-rapidapi-host': 'cars-by-api-ninjas.p.rapidapi.com'
+//     }
+//     const response=await fetch(`https://cars-by-api-ninjas.p.rapidapi.com/v1/cars?make=${manufacturer}&year=${year}&model=${model}&limit=${limit}&fuel_type=${fuel}`, {
+//         headers: headers
+//     });
+//     const result=await response.json();
+//     return result;
+// }
 
-    
+export async function fetchCars({ manufacturer, year, model }: { manufacturer: string; year: number; model: string; }) {
+    // NHTSA использует формат: /GetModelsForMakeYear/make/{make}/modelyear/{year}?format=json
+    const url = `https://vpic.nhtsa.dot.gov{manufacturer}/modelyear/${year}?format=json `;
+
+    try {
+        const response = await fetch(url);
+        const data = await response.json();
+        
+        // NHTSA возвращает массив в поле Results
+        // Мы можем отфильтровать его по конкретной модели, если она указана
+        const cars = data.Results || [];
+        
+        if (model) {
+            return cars.filter((car: any) => 
+                car.Model_Name.toLowerCase().includes(model.toLowerCase())
+            );
+        }
+        
+        return cars;
+    } catch (error) {
+        console.error("Error fetching from NHTSA:", error);
+        return [];
+    }
+}    
+
 
 
 export const generateCarImageUrl = (car: CarProps, angle?: string) => {
-  const url = new URL("https://cdn.imagin.studio/getimage");
+  const url = new URL("https://api.pexels.com{encodeURIComponent(query)}&per_page=1");
   const { make, model, year } = car;
 
   url.searchParams.append('customer', process.env.NEXT_PUBLIC_IMAGIN_API_KEY || '');
